@@ -71,6 +71,7 @@
 
 !/kitty/
 !/kitty/autostart.session
+!/kitty/codex-sudo.sh
 !/kitty/codex-v2rayn.sh
 !/kitty/colors.conf
 !/kitty/font.conf
@@ -126,6 +127,7 @@
 !/waybar/scripts/get_keyboard_layout.sh
 !/waybar/scripts/night-light.sh
 !/waybar/scripts/player_daemon.sh
+!/waybar/scripts/players.py
 !/waybar/scripts/vpn_status.sh
 !/waybar/scripts/vpn_switch.sh
 !/waybar/scripts/waybar_player.sh
@@ -140,3 +142,7 @@
 !/zsh/fzf-preview
 !/zsh/yandex-music-control
 !/zsh/ym_like
+
+!/fontconfig/
+!/fontconfig/conf.d/
+!/fontconfig/conf.d/99-yandex-music.conf

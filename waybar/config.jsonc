@@ -16,6 +16,7 @@
     ],
     "custom/player": {
         "exec": "~/.config/waybar/scripts/waybar_player.sh",
+        "escape": true,
         "return-type": "json",
         "interval": 1,
         "signal": 5,
