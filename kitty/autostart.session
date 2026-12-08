@@ -1,0 +1,4 @@
+layout splits
+launch
+launch --location=vsplit --bias=47 zsh -c 'sh "${XDG_CONFIG_HOME:-$HOME/.config}/hypr/scripts/wait-v2rayn.sh" && sh "${XDG_CONFIG_HOME:-$HOME/.config}/kitty/codex-v2rayn.sh"; exec zsh -i'
+launch --location=hsplit --bias=50 zsh -i
